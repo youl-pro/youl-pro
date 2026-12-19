@@ -47,15 +47,15 @@ Application full-stack permettant aux utilisateurs de gérer leurs propres proje
 
 **Technologies :** ASP.NET Core, C#, Entity Framework Core, PostgreSQL, React.
 
+### 📺 [Distributeur D-codeurs – Gestion de décodeurs](https://github.com/youl-pro/distributeurD-codeurs)
+Application full-stack avec interface administrateur et espace client, authentification et notifications.
+
+**Technologies :** Java, Spring Boot, React, MySQL, JPA/Hibernate.
+
 ### 📝 [SuiviStages – Suivi de candidatures](https://github.com/youl-pro/SuiviStages)
 Application full-stack pour organiser et suivre les candidatures de stage. Projet en cours de développement.
 
 **Technologies :** ASP.NET Core, C#, PostgreSQL, React.
-
-### 📺 Gestion de décodeurs
-Application full-stack avec interface administrateur et espace client, authentification et notifications.
-
-**Technologies :** Java, Spring Boot, React, MySQL, JPA/Hibernate.
 
 ### 🍔 [Burger Code](https://github.com/youl-pro/burger-code)
 Application Web CRUD de gestion de menus et de commandes.
