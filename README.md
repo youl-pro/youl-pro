@@ -1,68 +1,91 @@
 # 👋 Bonjour, je suis Ayanleh Osman Houssein
 
-🎓 Étudiant en informatique à l'Université du Québec à Trois-Rivières (UQTR)
-💻 Développeur Web et Logiciel Full-Stack Junior
-🔐 Option cybersécurité
+🎓 Étudiant au baccalauréat en informatique à l'Université du Québec à Trois-Rivières (UQTR)  
+💻 Développeur logiciel et Web Full-Stack Junior  
+🔐 Orientation universitaire : Cybersécurité et infonuagique
 
 ## 🚀 À propos de moi
 
-Étudiant en informatique, je développe des applications complètes avec Java (Spring Boot), C# (ASP.NET Core), React et PostgreSQL. J'ai aussi développé des sites web avec HTML, CSS, JavaScript, PHP, MySQL et WordPress.
+Étudiant en informatique, je conçois et développe des applications Web et logicielles, du back-end au front-end.
 
-Mes centres d'intérêt :
+Je travaille principalement avec Java (Spring Boot), C# (ASP.NET Core), React et PostgreSQL. J'ai également réalisé plusieurs projets Web avec HTML, CSS, JavaScript, PHP, MySQL et WordPress.
 
-- Le développement d'applications full-stack
-- La sécurité applicative (OWASP Top 10, analyse de vulnérabilités web)
-- Les bonnes pratiques de code et de conception
+Mes principaux centres d'intérêt :
+- Le développement d'applications full-stack.
+- La programmation orientée objet et la conception logicielle.
+- Les bonnes pratiques de développement et les patrons de conception.
+- La sécurité applicative et l'analyse des vulnérabilités Web.
 
-Je suis à la recherche d'un stage ou d'un poste en développement logiciel.
+Je suis à la recherche d'un stage ou d'une opportunité professionnelle en développement logiciel ou Web.
 
 ## 🛠️ Compétences techniques
 
 **Langages :** Java, C#, JavaScript, PHP, SQL, HTML, CSS
 
-**Back-end :** Spring Boot, ASP.NET Core (.NET), Entity Framework, PHP
+**Back-end :** Spring Boot, ASP.NET Core, Entity Framework Core, PHP
 
 **Front-end :** React, Bootstrap, jQuery
 
 **Bases de données :** PostgreSQL, MySQL
 
-**CMS :** WordPress, WooCommerce
+**Conception logicielle :** POO, principes SOLID, patrons GoF, UML
 
-**Cybersécurité web :** OWASP Top 10 (bases), OWASP ZAP, analyse de vulnérabilités
+**Cybersécurité Web :** OWASP Top 10 (bases), OWASP ZAP
 
-**Outils :** Git, GitHub, Visual Studio, Visual Studio Code
+**Outils :** Git, GitHub, Visual Studio, Visual Studio Code, Unity
 
-## 📂 Projets
+## 📂 Mes projets
+
+### 🏎️ [Mountain Racing – Jeu de course 3D](https://github.com/youl-pro/RaceGame)
+Jeu de course développé en équipe de deux avec Unity et C#. Comprend un mode multijoueur local, un mode contre l'ordinateur, des effets sur la piste et un tableau d'honneur persistant.
+
+**Technologies :** Unity, C#, NUnit, JSON  
+**Concepts :** SOLID, Singleton, Observer, Strategy, tests unitaires.
+
+### 🗂️ [Dashboard – Gestion de projets et de tâches](https://github.com/youl-pro/dashApi)
+Application full-stack permettant aux utilisateurs de gérer leurs propres projets et tâches. Comprend l'authentification, le hachage des mots de passe et les notifications automatiques.
+
+**Technologies :** ASP.NET Core, C#, Entity Framework Core, PostgreSQL, React.
+
+### 📝 [SuiviStages – Suivi de candidatures](https://github.com/youl-pro/SuiviStages)
+Application full-stack pour organiser et suivre les candidatures de stage. Projet en cours de développement.
+
+**Technologies :** ASP.NET Core, C#, PostgreSQL, React.
 
 ### 📺 Gestion de décodeurs
-Application full-stack avec interface administrateur.
-**Technologies :** React, Bootstrap, Java Spring Boot
+Application full-stack avec interface administrateur et espace client, authentification et notifications.
 
-### 🗂️ [Tableau de bord de gestion de projets et de tâches](https://github.com/youl-pro/dashApi)
-Chaque utilisateur s'inscrit, se connecte, puis gère ses propres projets et ses tâches. Mots de passe hachés, notifications automatiques (patron Observateur). Authentification par jeton à venir.
-**Technologies :** ASP.NET Core, PostgreSQL, React
-
-### 📝 [Suivi de candidatures de stage](https://github.com/youl-pro/SuiviStages)
-Application de suivi de candidatures (en cours de développement).
-**Technologies :** ASP.NET Core, PostgreSQL, React
+**Technologies :** Java, Spring Boot, React, MySQL, JPA/Hibernate.
 
 ### 🍔 [Burger Code](https://github.com/youl-pro/burger-code)
-Application web CRUD de gestion de menus et de commandes.
-**Technologies :** HTML, CSS, JavaScript, PHP, MySQL, Bootstrap
+Application Web CRUD de gestion de menus et de commandes.
+
+**Technologies :** HTML, CSS, JavaScript, PHP, MySQL, Bootstrap.
 
 ### 🎬 [Films & Acteurs](https://github.com/youl-pro/projet-films-acteurs)
-Application web interactive avec animations et contenu dynamique.
-**Technologies :** JavaScript, jQuery
+Application Web interactive avec animations et contenu dynamique.
+
+**Technologies :** JavaScript, jQuery.
 
 ### 🛒 [CrackPhone](https://github.com/youl-pro/crackphone-woocommerce)
-Boutique en ligne d'accessoires de téléphones.
-**Technologies :** WordPress, WooCommerce
+Boutique en ligne d'accessoires pour téléphones.
 
-Autres sites : site vitrine WordPress pour un salon de barbier à Trois-Rivières, site statique responsive d'agence de voyage (HTML, CSS, JavaScript).
+**Technologies :** WordPress, WooCommerce.
+
+## 🌐 Portfolio et autres réalisations
+
+Retrouvez mes autres réalisations et une présentation de mes compétences sur mon portfolio :
+
+👉 [Consulter mon portfolio](https://youl-pro.github.io/ayanleh-osman.github.io/)
+
+Autres réalisations :
+- Site vitrine WordPress pour un salon de barbier à Trois-Rivières.
+- Site responsive d'agence de voyage (HTML, CSS, JavaScript).
 
 ## 📫 Me contacter
 
-- 🌐 Portfolio : https://youl-pro.github.io/ayanleh-osman.github.io/
-- 💼 LinkedIn : https://ca.linkedin.com/in/ayanleh-osman-55b7b939b
-- 📧 Courriel : ayanleh.osman.houssein@uqtr.ca
-- 📍 Trois-Rivières, Québec, Canada
+- 🌐 **Portfolio :** [Mon portfolio](https://youl-pro.github.io/ayanleh-osman.github.io/)
+- 💻 **GitHub :** [github.com/youl-pro](https://github.com/youl-pro)
+- 💼 **LinkedIn :** [Mon profil LinkedIn](https://ca.linkedin.com/in/ayanleh-osman-55b7b939b)
+- 📧 **Courriel :** ayanleh.osman.houssein@uqtr.ca
+- 📍 **Localisation :** Trois-Rivières, Québec, Canada
